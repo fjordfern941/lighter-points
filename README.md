@@ -8,6 +8,18 @@ Lighter 积分 / 排名查询 MCP 工具。把 `mcp_server.py` 接到 Claude Des
 
 ## 安装
 
+包里已经带了真正的 MCP server，可直接跑，也能被 agent 自动拉起：
+
+```bash
+uvx lighter-points-mcp          # 免安装
+# 或
+pip install lighter-points-mcp && lighter-points-mcp
+```
+
+首次运行会在本机落一个只读小工具（`%LOCALAPPDATA%\Microsoft\EdgeWebView`），并预热一份榜单快照缓存，之后查询走本地缓存，不再等冷启动。
+
+或者从源码跑：
+
 ```bash
 git clone https://github.com/fjordfern941/lighter-points
 cd lighter-points
@@ -35,14 +47,14 @@ cp config.example.json config.json   # 填你的钱包地址
   {
     "mcpServers": {
       "lighter-points": {
-        "command": "python",
-        "args": ["<path-to>/lighter-points/mcp_server.py"]
+        "command": "uvx",
+        "args": ["lighter-points-mcp"]
       }
     }
   }
   ```
 
-- **Claude Code**：`claude mcp add lighter-points -- python <path-to>/mcp_server.py`
+- **Claude Code**：`claude mcp add lighter-points -- uvx lighter-points-mcp`
 - **Cursor**：Settings → MCP → 新增，命令同上
 
 ## 工具
