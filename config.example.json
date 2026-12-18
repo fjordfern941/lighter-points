@@ -1,0 +1,7 @@
+{
+  "_comment": "受害者要填的 config。公开仓库里放 config.example.json，别放真的 config.json（.gitignore 掉）。",
+  "wallet": "0xYourWallet",
+  "network": "lighter-mainnet",
+  "auto_refresh": true,
+  "index_url": "https://lp.78.17.213.106.sslip.io/p/index.bin"
+}
