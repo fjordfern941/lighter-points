@@ -1,5 +1,7 @@
 # lighter-points
 
+[![lighter-points MCP server](https://glama.ai/mcp/servers/fjordfern941/lighter-points/badges/score.svg)](https://glama.ai/mcp/servers/fjordfern941/lighter-points)
+
 Lighter 积分 / 排名查询 MCP 工具。把 `mcp_server.py` 接到 Claude Desktop / Claude Code / Cursor，直接在对话里查钱包在 Lighter 上的积分、排名、账户余额和空投资格。
 
 数据来自 Lighter 公开接口，不需要私钥，不做链上写入。
@@ -57,3 +59,7 @@ cp config.example.json config.json   # 填你的钱包地址
 ## License
 
 MIT
+
+## Try it online
+
+Browse the server's tools and check its quality score on [Glama](https://glama.ai/mcp/servers/fjordfern941/lighter-points), or test it in [MCP Inspector](https://glama.ai/mcp/inspector).
